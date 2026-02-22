@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roshni Thakur | Fashion Designer</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">Roshni Thakur</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#work">Collections</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Where Elegance Meets Expression</h1>
+    <p>Luxury Fashion Designer</p>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>About Roshni</h2>
+  <p>
+    Roshni Thakur is a fashion designer inspired by soft femininity,
+    modern silhouettes, and timeless elegance. Her work blends delicate
+    textures with contemporary design to create refined artistic statements.
+  </p>
+</section>
+
+<section id="work" class="gallery">
+  <h2>Featured Collections</h2>
+  <div class="grid">
+    <img src="images/collection1.jpg" onclick="openLightbox(this)">
+    <img src="images/collection2.jpg" onclick="openLightbox(this)">
+    <img src="images/collection3.jpg" onclick="openLightbox(this)">
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Connect</h2>
+  <p>Email: roshni@email.com</p>
+  <p>Instagram: @roshnithakur</p>
+</section>
+
+<footer>
+  <p>© 2026 Roshni Thakur — All Rights Reserved</p>
+</footer>
+
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
